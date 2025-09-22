@@ -5,7 +5,7 @@ from src.generators.playwright_gen import PlaywrightGenerator
 
 
 class AIBDDAgent:
-    def __init__(self, model_name="llama3", project_root: Path = None):
+    def __init__(self, model_name="gpt-oss:20b", project_root: Path = None):
         self.gherkin_gen = GherkinGenerator(model_name)
         self.playwright_gen = PlaywrightGenerator(model_name)
 
